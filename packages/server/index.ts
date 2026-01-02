@@ -1,6 +1,7 @@
 import express, { type Request, type Response } from 'express';
 import dotenv from 'dotenv';
 import chatRoutes from './routes/chatRoutes.ts';
+import reviewsRoutes from './routes/reviews.ts';
 
 dotenv.config();
 
@@ -10,6 +11,7 @@ app.use(express.json());
 const port = process.env.PORT || 3000;
 
 app.use(chatRoutes);
+app.use(reviewsRoutes);
 
 app.get('/', (req: Request, res: Response) => {
    res.send('Hello world!');

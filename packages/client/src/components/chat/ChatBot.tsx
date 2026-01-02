@@ -46,7 +46,7 @@ const ChatBot = () => {
    };
 
    return (
-      <div className="flex flex-col h-full">
+      <div className="flex flex-col h-full w-3xl self-center">
          <div className="flex flex-1 flex-col gap-3 mb-10 overflow-y-auto">
             <ChatMessages messages={messages} />
             {error && <p className="text-red-500">{error}</p>}
